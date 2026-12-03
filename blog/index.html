@@ -42,7 +42,9 @@
     .blog-card:hover{border-color:var(--border2);transform:translateY(-3px)}
     .blog-card-cover{aspect-ratio:16/9;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:32px}
     .blog-card-body{padding:22px 24px;flex:1;display:flex;flex-direction:column;gap:10px}
-    .blog-card-meta{font-size:11px;color:var(--text3);display:flex;gap:12px}
+    .blog-card-meta{font-size:11px;color:var(--text3);display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+    .blog-card-meta > :not(:first-child){flex-shrink:0}
+    .blog-card-meta > :first-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
     .blog-card-title{font-family:var(--font-head);font-size:15px;font-weight:700;color:var(--text);line-height:1.35}
     .blog-card-excerpt{font-size:13px;color:var(--text2);line-height:1.6;flex:1}
     .blog-card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px solid var(--border)}
@@ -63,15 +65,15 @@
     .soon-title{font-family:var(--font-head);font-size:18px;font-weight:700;color:var(--text);margin-bottom:10px}
     .soon-text{font-size:14px;color:var(--text2);line-height:1.6;margin-bottom:20px}
     .soon-close{background:var(--bg3);border:none;color:var(--text2);border-radius:8px;padding:8px 20px;font-size:13px;cursor:pointer;font-family:var(--font-body)}
-    @media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:600px){.blog-grid{grid-template-columns:1fr}}
+    @media(max-width:960px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.blog-list-container{padding-inline:24px}.blog-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
 <script src="../assets/js/nav.js?v=20261013-prompts"></script>
 <main>
 <section style="padding-top:calc(var(--nav-h) + 48px);padding-bottom:24px"><div class="container"><div style="text-align:center;margin-bottom:8px"><div style="display:inline-flex;align-items:center;gap:12px;font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-family:var(--font-head)"><span style="height:1px;background:var(--accent);width:40px;display:inline-block"></span>Performance Marketing<span style="height:1px;background:var(--accent);width:40px;display:inline-block"></span></div></div><h1 class="section-title" style="font-size:clamp(28px,4vw,48px);margin-bottom:10px">Блог</h1><p class="section-sub">Разбираю реальные кейсы, инструменты и подходы к рекламе</p></div></section>
-<section style="padding-top:0;padding-bottom:96px"><div class="container">
+<section style="padding-top:0;padding-bottom:96px"><div class="container blog-list-container">
   <div class="blog-filters">
     <div class="cat-filters" id="cat-filters" role="group" aria-label="Рубрики блога">
       <button type="button" class="cat-btn" data-cat="all" aria-controls="blog-grid" aria-pressed="true">Все статьи</button>
@@ -96,7 +98,7 @@
     <a href="yandex-direct-poisk-ili-rsya/" class="blog-card fade-up" data-cat="yandex" data-topic="setup">
       <div class="blog-card-cover" aria-hidden="true">🔎</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Поиск и РСЯ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
         <div class="blog-card-title">Поиск или РСЯ в Яндекс Директе: в чём разница и что выбрать</div>
         <div class="blog-card-excerpt">Сравниваем Поиск и РСЯ на примере автосервиса. Как выбрать первый тест и оценить кампании по целевым обращениям.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -105,7 +107,7 @@
     <a href="yandex-direct-otklyuchit-ploshchadki-rsya/" class="blog-card fade-up" data-cat="yandex" data-topic="placements">
       <div class="blog-card-cover" aria-hidden="true">📊</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Площадки РСЯ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
         <div class="blog-card-title">Как отключить площадки РСЯ в Яндекс Директе и проверить результат</div>
         <div class="blog-card-excerpt">Где открыть отчёт «Площадки», когда ограничивать показы и как сравнить стоимость целевых заявок после изменений.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -114,7 +116,7 @@
     <a href="yandex-direct-avtotargeting-zaprosy/" class="blog-card fade-up" data-cat="yandex" data-topic="search-queries">
       <div class="blog-card-cover" aria-hidden="true">🎯</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Автотаргетинг</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
         <div class="blog-card-title">Автотаргетинг в Яндекс Директе: как проверить поисковые запросы</div>
         <div class="blog-card-excerpt">Как выделить запросы, подобранные автотаргетингом, прочитать категории и понять, что изменить.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -123,7 +125,7 @@
     <a href="yandex-direct-personalizaciya-obyavleniy/" class="blog-card fade-up" data-cat="yandex" data-topic="setup">
       <div class="blog-card-cover" aria-hidden="true">✏️</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Персонализация</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
         <div class="blog-card-title">Как Яндекс Директ меняет текст объявления и где посмотреть варианты</div>
         <div class="blog-card-excerpt">Как открыть примеры адаптированных объявлений, отличить предпросмотр от статистики и управлять формулировками.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -132,7 +134,7 @@
     <a href="yandex-business-celi-reklamy/" class="blog-card fade-up" data-cat="maps" data-topic="business-goals">
       <div class="blog-card-cover" aria-hidden="true">📍</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Карты · Цели Яндекс Бизнеса</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Карты</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>4 мин</span></div>
         <div class="blog-card-title">Как выбрать цели для рекламы в Яндекс Бизнесе</div>
         <div class="blog-card-excerpt">Какие действия считать заявками, как связать цели сайта с Метрикой и где проверить звонки и переходы из карточки.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Карты</span><span class="read-more">Читать →</span></div>
@@ -141,7 +143,7 @@
     <a href="kuda-prikhodyat-zayavki-s-sayta/" class="blog-card fade-up" data-cat="analytics" data-topic="conversions">
       <div class="blog-card-cover" aria-hidden="true">📨</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Аналитика · Формы и CRM</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
+        <div class="blog-card-meta"><span>Аналитика</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
         <div class="blog-card-title">Куда приходят заявки с сайта и как проверить отправку формы</div>
         <div class="blog-card-excerpt">Как найти получателей формы, отправить тестовую заявку и проверить доставку в CRM или почту.</div>
         <div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-more">Читать →</span></div>
@@ -150,7 +152,7 @@
     <a href="kak-proverit-yandex-metriku/" class="blog-card fade-up" data-cat="analytics" data-topic="conversions">
       <div class="blog-card-cover" aria-hidden="true">📊</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Аналитика · Яндекс Метрика</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
+        <div class="blog-card-meta"><span>Аналитика</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
         <div class="blog-card-title">Как проверить счётчик и цели Яндекс Метрики на сайте</div>
         <div class="blog-card-excerpt">Как проверить установку счётчика, открыть панель Метрики на сайте и сверить отправку формы с заявкой в CRM.</div>
         <div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-more">Читать →</span></div>
@@ -159,7 +161,7 @@
     <a href="yandex-direct-crm-prodazhi/" class="blog-card fade-up" data-cat="yandex analytics" data-topic="conversions">
       <div class="blog-card-cover" aria-hidden="true">🔗</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · CRM и офлайн-конверсии</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
         <div class="blog-card-title">Заявки из Яндекс Директа есть, а продаж нет: как связать рекламу с CRM</div>
         <div class="blog-card-excerpt">Как сверить воронку, связать CRM с Метрикой и проверить, что Директ учитывает квалифицированные заявки и оплаты.</div>
         <div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-more">Читать →</span></div>
@@ -168,7 +170,7 @@
     <a href="yandex-direct-poiskovye-zaprosy/" class="blog-card fade-up" data-cat="yandex" data-topic="search-queries">
       <div class="blog-card-cover" aria-hidden="true">🔎</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Поисковые запросы</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>6 мин</span></div>
         <div class="blog-card-title">Поисковые запросы в Яндекс Директе: отчёт и минус-фразы</div>
         <div class="blog-card-excerpt">Где открыть отчёт, как понять причину показа и добавить минус-фразу, сохранив полезные запросы.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -177,7 +179,7 @@
     <a href="yandex-direct-net-zayavok/" class="blog-card fade-up" data-cat="yandex analytics" data-topic="diagnostics">
       <div class="blog-card-cover" aria-hidden="true">🔍</div>
       <div class="blog-card-body">
-        <div class="blog-card-meta"><span>Яндекс Директ · Диагностика</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>5 мин</span></div>
+        <div class="blog-card-meta"><span>Яндекс Директ</span><span>·</span><time datetime="2026-11">Ноябрь 2026</time><span>·</span><span>5 мин</span></div>
         <div class="blog-card-title">Яндекс Директ тратит бюджет, а заявок нет: три проверки</div>
         <div class="blog-card-excerpt">Как проверить цели Метрики и данные CRM, поисковые запросы и площадки РСЯ.</div>
         <div class="blog-card-footer"><span class="tag">Яндекс Директ</span><span class="read-more">Читать →</span></div>
@@ -192,13 +194,13 @@
         <div class="blog-card-footer"><span class="tag">Карты</span><span class="read-more">Читать →</span></div>
       </div>
     </a>
-    <a href="pmax-signaly/" class="blog-card fade-up" data-cat="google-ads" data-topic="pmax"><div class="blog-card-cover">🧭</div><div class="blog-card-body"><div class="blog-card-meta"><span>Google Ads · PMax</span><span>·</span><span>Июль 2026</span><span>·</span><span>3 мин</span></div><div class="blog-card-title">Что такое сигнал в Performance Max и зачем он нужен</div><div class="blog-card-excerpt">Простое объяснение audience signals: что можно добавить, почему это не look-alike и чем сигналы помогают алгоритму.</div><div class="blog-card-footer"><span class="tag">Google Ads</span><span class="read-more">Читать →</span></div></div></a>
-    <a href="deshevye-lidy-necelevye-b2b/" class="blog-card fade-up" data-cat="b2b yandex analytics" data-topic="lead-quality"><div class="blog-card-cover">👁️</div><div class="blog-card-body"><div class="blog-card-meta"><span>B2B · Сайт</span><span>·</span><span>Июнь 2026</span><span>·</span><span>6 мин</span></div><div class="blog-card-title">Как первый экран сайта влияет на качество B2B-лидов</div><div class="blog-card-excerpt">Разбор про контекстную рекламу, внимание пользователя на сайте и фильтрацию нецелевых заявок.</div><div class="blog-card-footer"><span class="tag">B2B</span><span class="read-more">Читать →</span></div></div></a>
-    <a href="qr-kod-yandex-karty-prilozhenie/" class="blog-card fade-up" data-cat="analytics maps" data-topic="qr-codes"><div class="blog-card-cover">🗺️</div><div class="blog-card-body"><div class="blog-card-meta"><span>Яндекс.Карты · QR</span><span>·</span><span>Июнь 2026</span><span>·</span><span>5 мин</span></div><div class="blog-card-title">QR-код на Яндекс.Карты, который сразу открывает приложение</div><div class="blog-card-excerpt">Пошаговая инструкция: deep link, fallback-страница, проверка на смартфоне и UTM-метки для офлайн-баннера.</div><div class="blog-card-footer"><span class="tag">Карты</span><span class="read-more">Читать →</span></div></div></a>
+    <a href="pmax-signaly/" class="blog-card fade-up" data-cat="google-ads" data-topic="pmax"><div class="blog-card-cover">🧭</div><div class="blog-card-body"><div class="blog-card-meta"><span>Google Ads</span><span>·</span><span>Июль 2026</span><span>·</span><span>3 мин</span></div><div class="blog-card-title">Что такое сигнал в Performance Max и зачем он нужен</div><div class="blog-card-excerpt">Простое объяснение audience signals: что можно добавить, почему это не look-alike и чем сигналы помогают алгоритму.</div><div class="blog-card-footer"><span class="tag">Google Ads</span><span class="read-more">Читать →</span></div></div></a>
+    <a href="deshevye-lidy-necelevye-b2b/" class="blog-card fade-up" data-cat="b2b yandex analytics" data-topic="lead-quality"><div class="blog-card-cover">👁️</div><div class="blog-card-body"><div class="blog-card-meta"><span>B2B</span><span>·</span><span>Июнь 2026</span><span>·</span><span>6 мин</span></div><div class="blog-card-title">Как первый экран сайта влияет на качество B2B-лидов</div><div class="blog-card-excerpt">Разбор про контекстную рекламу, внимание пользователя на сайте и фильтрацию нецелевых заявок.</div><div class="blog-card-footer"><span class="tag">B2B</span><span class="read-more">Читать →</span></div></div></a>
+    <a href="qr-kod-yandex-karty-prilozhenie/" class="blog-card fade-up" data-cat="analytics maps" data-topic="qr-codes"><div class="blog-card-cover">🗺️</div><div class="blog-card-body"><div class="blog-card-meta"><span>Яндекс.Карты</span><span>·</span><span>Июнь 2026</span><span>·</span><span>5 мин</span></div><div class="blog-card-title">QR-код на Яндекс.Карты, который сразу открывает приложение</div><div class="blog-card-excerpt">Пошаговая инструкция: deep link, fallback-страница, проверка на смартфоне и UTM-метки для офлайн-баннера.</div><div class="blog-card-footer"><span class="tag">Карты</span><span class="read-more">Читать →</span></div></div></a>
     <a href="master-kampanii-ploshchadki-byudzhet/" class="blog-card fade-up" data-cat="yandex" data-topic="setup"><div class="blog-card-cover">🎯</div><div class="blog-card-body"><div class="blog-card-meta"><span>Яндекс.Директ</span><span>·</span><span>Май 2026</span><span>·</span><span>8 мин</span></div><div class="blog-card-title">Мастер кампаний в Яндекс Директ: настройка и анализ площадок</div><div class="blog-card-excerpt">Где смотреть площадки, как чистить нерелевантные размещения и что проверить в настройках кампании.</div><div class="blog-card-footer"><span class="tag">Мастер кампаний</span><span class="read-more">Читать →</span></div></div></a>
-    <a href="kak-snizit-cpql-v-b2b/" class="blog-card fade-up" data-cat="b2b" data-topic="ad-economics"><div class="blog-card-cover">📉</div><div class="blog-card-body"><div class="blog-card-meta"><span>B2B · Performance</span><span>·</span><span>Май 2026</span><span>·</span><span>4 мин</span></div><div class="blog-card-title">Как снизить CPQL в B2B без уменьшения бюджета</div><div class="blog-card-excerpt">5 рабочих способов улучшить качество лидов, не сокращая расходы на рекламу.</div><div class="blog-card-footer"><span class="tag">B2B</span><span class="read-more">Читать →</span></div></div></a>
+    <a href="kak-snizit-cpql-v-b2b/" class="blog-card fade-up" data-cat="b2b" data-topic="ad-economics"><div class="blog-card-cover">📉</div><div class="blog-card-body"><div class="blog-card-meta"><span>B2B</span><span>·</span><span>Май 2026</span><span>·</span><span>4 мин</span></div><div class="blog-card-title">Как снизить CPQL в B2B без уменьшения бюджета</div><div class="blog-card-excerpt">5 рабочих способов улучшить качество лидов, не сокращая расходы на рекламу.</div><div class="blog-card-footer"><span class="tag">B2B</span><span class="read-more">Читать →</span></div></div></a>
     <a href="struktura-google-ads-2026/" class="blog-card fade-up" data-cat="google-ads" data-topic="setup"><div class="blog-card-cover">⚙️</div><div class="blog-card-body"><div class="blog-card-meta"><span>Google Ads</span><span>·</span><span>Май 2026</span><span>·</span><span>5 мин</span></div><div class="blog-card-title">Структура рекламного кабинета Google Ads в 2026 году</div><div class="blog-card-excerpt">Как выстроить кампании, настроить конверсии и UTM-аналитику.</div><div class="blog-card-footer"><span class="tag">Google Ads</span><span class="read-more">Читать →</span></div></div></a>
-    <a href="google-ads-offline-conversions-qualified-leads/" class="blog-card fade-up" data-cat="google-ads analytics" data-topic="conversions"><div class="blog-card-cover">🔗</div><div class="blog-card-body"><div class="blog-card-meta"><span>Аналитика · Google Ads</span><span>·</span><span>Май 2026</span><span>·</span><span>6 мин</span></div><div class="blog-card-title">60% квал-лидов не доходили до Google Ads</div><div class="blog-card-excerpt">Разбор на основе EdTech-проекта: почему CRM, n8n и GA4 передавали неполные данные и как это влияло на обучение кампаний.</div><div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-more">Читать →</span></div></div></a>
+    <a href="google-ads-offline-conversions-qualified-leads/" class="blog-card fade-up" data-cat="google-ads analytics" data-topic="conversions"><div class="blog-card-cover">🔗</div><div class="blog-card-body"><div class="blog-card-meta"><span>Аналитика</span><span>·</span><span>Май 2026</span><span>·</span><span>6 мин</span></div><div class="blog-card-title">60% квал-лидов не доходили до Google Ads</div><div class="blog-card-excerpt">Разбор на основе EdTech-проекта: почему CRM, n8n и GA4 передавали неполные данные и как это влияло на обучение кампаний.</div><div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-more">Читать →</span></div></div></a>
     <div class="blog-card fade-up" data-cat="analytics" data-topic="ad-economics" onclick="showSoon()"><div class="blog-card-cover">📊</div><div class="blog-card-body"><div class="blog-card-meta"><span>Performance</span><span>·</span><span>7 мин</span></div><div class="blog-card-title">CPL vs CPQL: почему нельзя оптимизировать рекламу только по лидам</div><div class="blog-card-excerpt">Разница между лидом и квалифицированным лидом. Как выстроить воронку метрик.</div><div class="blog-card-footer"><span class="tag">Аналитика</span><span class="read-soon">Скоро →</span></div></div></div>
     <div class="blog-card fade-up" data-cat="ecommerce" onclick="showSoon()"><div class="blog-card-cover">💡</div><div class="blog-card-body"><div class="blog-card-meta"><span>E-commerce</span><span>·</span><span>8 мин</span></div><div class="blog-card-title">Квиз вместо лендинга: когда это работает и когда нет</div><div class="blog-card-excerpt">4 проекта, где квиз дал рост конверсии, и 2 кейса, где он не сработал.</div><div class="blog-card-footer"><span class="tag">E-commerce</span><span class="read-soon">Скоро →</span></div></div></div>
   </div>
