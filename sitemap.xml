@@ -136,14 +136,14 @@
 
   <url>
     <loc>https://smirnovads.com/blog/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
@@ -163,7 +163,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/analytics/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
@@ -261,4 +261,24 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://smirnovads.com/blog/vyruchka-rastet-pribyl-padaet/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://smirnovads.com/blog/yandex-direct-nedelnyy-byudzhet/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://smirnovads.com/blog/yandex-direct-ne-vizhu-reklamu/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://smirnovads.com/blog/propushchennye-zvonki-klientov/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://smirnovads.com/blog/stoimost-privlecheniya-klienta-cac/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
 </urlset>
