@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://smirnovads.com/audit-reklamnyh-kampaniy/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://smirnovads.com/web-analytics/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://smirnovads.com/blog/yandex-direct-ili-yandex-business/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -58,7 +66,7 @@
 
   <url>
     <loc>https://smirnovads.com/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -72,7 +80,7 @@
 
   <url>
     <loc>https://smirnovads.com/cases/</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -86,7 +94,7 @@
 
   <url>
     <loc>https://smirnovads.com/cases/usa-auto-ecommerce/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -114,7 +122,7 @@
 
   <url>
     <loc>https://smirnovads.com/cases/moto-ecommerce/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -160,7 +168,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/ecommerce/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
@@ -170,22 +178,22 @@
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct-crm-prodazhi/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct-poiskovye-zaprosy/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct-net-zayavok/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/remove-yandex-maps-ads/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -206,21 +214,21 @@
 
   <url>
     <loc>https://smirnovads.com/blog/kak-snizit-cpql-v-b2b/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/struktura-google-ads-2026/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/google-ads-offline-conversions-qualified-leads/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -241,7 +249,7 @@
 
   <url>
     <loc>https://smirnovads.com/prompts/proverka-skrytyh-skriptov/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

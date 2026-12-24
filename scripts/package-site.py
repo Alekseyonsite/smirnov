@@ -10,7 +10,7 @@ import subprocess
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT_FILES = {'index.html', '404.html', 'favicon.ico', 'favicon.svg', 'robots.txt', 'sitemap.xml'}
-PAGE_DIRS = {'blog', 'cases', 'en', 'privacy', 'utm', 'prompts'}
+PAGE_DIRS = {'audit-reklamnyh-kampaniy', 'web-analytics', 'blog', 'cases', 'en', 'privacy', 'utm', 'prompts'}
 ASSET_EXTENSIONS = {'.css', '.js', '.mjs', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.ico', '.woff', '.woff2', '.gif', '.avif'}
 
 
