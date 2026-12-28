@@ -136,14 +136,14 @@
 
   <url>
     <loc>https://smirnovads.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
@@ -153,7 +153,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-maps/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
@@ -163,7 +163,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/analytics/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
@@ -173,7 +173,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/kak-proverit-yandex-metriku/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
@@ -183,7 +183,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/yandex-direct-poiskovye-zaprosy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <url>
@@ -193,7 +193,7 @@
 
   <url>
     <loc>https://smirnovads.com/blog/remove-yandex-maps-ads/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -281,4 +281,9 @@
     <loc>https://smirnovads.com/blog/stoimost-privlecheniya-klienta-cac/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
+  <url><loc>https://smirnovads.com/blog/reklama-v-yandex-kartah/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://smirnovads.com/blog/klyuchevye-slova-yandex-direct/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://smirnovads.com/blog/yandex-karta-na-sayt/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://smirnovads.com/blog/schetchik-metriki-v-direkte/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://smirnovads.com/blog/statistika-yandex-direct/</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

@@ -167,3 +167,10 @@
   border-radius: var(--radius);
 }
 .article-cost output { font-weight: 700; color: var(--accent); }
+
+.guide-data {overflow-x:auto; margin:24px 0; border:1px solid var(--border); border-radius:14px}
+.article-body .guide-data table {margin:0; table-layout:fixed; overflow-wrap:anywhere}
+.article-body .guide-data td {vertical-align:top}
+.article-body .guide-data th {font-family:inherit; text-transform:none; font-size:14px; color:var(--text)}
+.article-body .guide-data tr:last-child td {border-bottom:0}
+@media(max-width:540px){.article-body .guide-data :is(th,td){font-size:13px;padding:10px 7px;line-height:1.5;hyphens:auto}}
