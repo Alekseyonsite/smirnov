@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звонки в Яндекс Метрике — как определить источник звонка</title>
+  <meta name="description" content="Как найти звонок в Яндекс Метрике, проверить подмену номера и понять, можно ли восстановить источник, если раньше у всех был один телефон.">
+  <meta name="author" content="Алексей Смирнов">
+  <link rel="canonical" href="https://smirnovads.com/blog/istochniki-zvonkov-v-metrike/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://smirnovads.com/blog/istochniki-zvonkov-v-metrike/">
+  <meta property="og:title" content="Как узнать, с какой рекламы позвонил клиент, и где посмотреть звонки в Яндекс Метрике">
+  <meta property="og:description" content="Как найти звонок в Яндекс Метрике, проверить подмену номера и понять, можно ли восстановить источник, если раньше у всех был один телефон.">
+  <meta property="og:image" content="https://smirnovads.com/assets/img/og-home.png">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Алексей Смирнов">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как узнать, с какой рекламы позвонил клиент, и где посмотреть звонки в Яндекс Метрике">
+  <meta name="twitter:description" content="Как найти звонок в Яндекс Метрике, проверить подмену номера и понять, можно ли восстановить источник, если раньше у всех был один телефон.">
+  <meta name="twitter:image" content="https://smirnovads.com/assets/img/og-home.png">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": "https://smirnovads.com/blog/istochniki-zvonkov-v-metrike/",
+  "headline": "Как узнать, с какой рекламы позвонил клиент, и где посмотреть звонки в Яндекс Метрике",
+  "description": "Как найти звонок в Яндекс Метрике, проверить подмену номера и понять, можно ли восстановить источник, если раньше у всех был один телефон.",
+  "author": {
+    "@type": "Person",
+    "name": "Алексей Смирнов",
+    "url": "https://smirnovads.com/"
+  },
+  "image": "https://smirnovads.com/assets/img/og-home.png",
+  "dateCreated": "2026-12-29",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "articleSection": "Аналитика",
+  "inLanguage": "ru"
+}
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://smirnovads.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://smirnovads.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Аналитика",
+      "item": "https://smirnovads.com/blog/analytics/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Источники звонков",
+      "item": "https://smirnovads.com/blog/istochniki-zvonkov-v-metrike/"
+    }
+  ]
+}
+  </script>
+  <!-- Yandex.Metrika counter -->
+  <script>
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=108992580', 'ym');
+    ym(108992580, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="stylesheet" href="/assets/css/main.css?v=6ebf57830229">
+  <link rel="stylesheet" href="/assets/css/blog-article.css?v=4ccc3fc3139a">
+</head>
+<body>
+<noscript><div class="article-counter"><img src="https://mc.yandex.ru/watch/108992580" alt=""></div></noscript>
+<script src="/assets/js/nav.js?v=7ac564a9bb0e"></script>
+<main class="blog-article">
+  <article>
+    <header class="article-hero article-reading-wrap">
+      <nav class="breadcrumb" aria-label="Навигация по сайту">
+        <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog/">Блог</a><span aria-hidden="true">/</span>
+        <a href="/blog/analytics/">Аналитика</a><span aria-hidden="true">/</span><span aria-current="page">Источники звонков</span>
+      </nav>
+      <p class="article-category">Аналитика · Источники звонков</p>
+      <h1>Как узнать, с какой рекламы позвонил клиент, и где посмотреть звонки в Яндекс Метрике</h1>
+      <div class="article-meta">
+        <span>Алексей Смирнов</span>
+        <time datetime="2026-12-29">29 декабря 2026</time>
+        <span class="article-reading-time">5 мин чтения</span>
+      </div>
+    </header>
+
+    <div class="article-body article-reading-wrap">
+<p>У клиники один телефон на вывеске, на сайте и в Яндекс Картах. За месяц администратор принял 80 звонков. Сколько из них привела реклама?</p>
+<p><strong>Если везде стоял один номер и связь звонков с рекламой не записывали, по журналу телефона точно разделить эти 80 звонков нельзя.</strong> Но прежде чем отказываться от подсчёта, проверьте, какой номер видел сам клиент. Он мог отличаться от того, на который поступил вызов.</p>
+<nav class="article-toc" aria-label="Оглавление"><strong>В этой статье</strong><ol><li><a href="#step-1">Почему администратор видит один номер, а клиенты набирают разные</a></li><li><a href="#step-2">Где найти конкретный звонок в Метрике</a></li><li><a href="#step-3">Почему кликов по телефону больше, чем разговоров</a></li><li><a href="#step-4">Как проверить подмену номера своими силами</a></li><li><a href="#step-5">Как решить, какую рекламу оставить</a></li></ol></nav>
+<h2 id="step-1">Почему администратор видит один номер, а клиенты набирают разные</h2>
+<p>Представим, что в клинике работает коллтрекинг — сервис, который помогает узнать источник звонка. Сайт показывает посетителю специальный номер. Клиент набирает его, сервис переадресует вызов на обычный телефон администратора и записывает, на какой номер позвонили.</p>
+<p>Есть два распространённых способа использовать такие номера.</p>
+<div class="guide-data"><table>
+<thead>
+<tr>
+<th>Как устроено</th>
+<th>Что можно узнать</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Для Карт выделили отдельный постоянный номер. Это статический коллтрекинг</td>
+<td>Сколько раз набрали этот номер. Если он размещён только в Картах, можно оценить обращения из карточки.</td>
+</tr>
+<tr>
+<td>На сайте разным посетителям временно показывают разные номера. Это динамический коллтрекинг</td>
+<td>С каким визитом сервис связал звонок и откуда пришёл человек, если связку удалось установить.</td>
+</tr>
+</tbody></table></div>
+<p>Попросите у того, кто настраивал телефонию, список номеров и мест, где они используются. Уточните, сохранялся ли <strong>номер, который набрал клиент</strong>, до переадресации. В обычной истории входящих вы можете видеть только телефон звонящего. Для определения канала этого мало.</p>
+<h2 id="step-2">Где найти конкретный звонок в Метрике</h2>
+<p>Если сервис передаёт данные в Яндекс Метрику, откройте нужный счётчик и выберите день звонка. Начните с одного разговора, время которого знает администратор.</p>
+<ol>
+<li>Откройте «Отчёты» → «Звонки» → <a href="https://yandex.ru/support/metrica/ru/reports/calls-detail">«Звонки, детально»</a>. Найдите звонок по времени с учётом часового пояса. Посмотрите тип звонка и столбец «Последний источник трафика». Если звонок удалось связать с визитом, здесь вы увидите, откуда человек пришёл на сайт в этот визит.</li>
+<li>Перейдите в «Отчёты» → «Звонки» → <a href="https://yandex.ru/support/metrica/ru/reports/calls-sources">«Источники звонков»</a>. Здесь данные сгруппированы по источникам трафика. В этот отчёт попадают только динамические звонки.</li>
+<li>Если звонка нет даже в детализации, откройте журнал сервиса коллтрекинга. Уточните, в какой счётчик и когда он отправил данные. По <a href="https://yandex.ru/support/metrica/ru/data/calls">справке Метрики</a> после загрузки до появления звонков в отчётах может пройти до трёх часов.</li>
+</ol>
+<p>Статический звонок по выделенному номеру из Карт может быть в детализации. Искать у него визит на сайте бессмысленно. Человек мог позвонить прямо из карточки, ни разу не открыв сайт.</p>
+<h2 id="step-3">Почему кликов по телефону больше, чем разговоров</h2>
+<aside class="article-panel">
+<p><strong>Один пациент, два нажатия и один приём</strong></p>
+<p>Допустим, пациент дважды нажал на номер с телефона. Первый раз закрыл окно вызова, второй раз позвонил и записался. Сайт мог зарегистрировать два нажатия, телефония — один вызов, а администратор — одну запись.</p>
+<p>Возможен и обратный случай. Пациент увидел номер на компьютере и набрал его вручную. Разговор состоялся без единого нажатия на сайте.</p>
+</aside>
+<p>Поэтому цель «Клик по номеру» полезна для проверки сайта. Для оценки работы администраторов откройте журнал вызовов. Для решения, стоит ли увеличивать расходы на рекламу, понадобятся ещё записи и состоявшиеся приёмы.</p>
+<h2 id="step-4">Как проверить подмену номера своими силами</h2>
+<p>Договоритесь с администратором о тестовом звонке. Выберите один канал, для которого специалист настроил подмену. Уточните условия показа номера. При обычном заходе с закладки они могут не выполняться.</p>
+<p>Попросите специалиста дать тестовый маршрут для этого канала. Откройте страницу, проверьте номер на экране и в окне набора при нажатии. Если на кнопке остался старый телефон, человек может увидеть один номер, а позвонить на другой.</p>
+<p>Позвоните, дождитесь ответа и запишите время. Отметьте обращение как тестовое в системе учёта клиентов. После передачи данных пройдите путь от журнала телефонии до источника визита. Если вызов теряется на одном из шагов, дальше проверяйте именно этот участок.</p>
+<p><a download="istochniki-zvonkov-v-metrike.csv" href="data:text/csv;base64,77u/0K3RgtCw0L870JfQstC+0L3QvtC6INGBINGB0LDQudGC0LA70JfQstC+0L3QvtC6INC/0L4g0L3QvtC80LXRgNGDINCyINCa0LDRgNGC0LDRhTvQp9GC0L4g0LjQt9Cy0LXRgdGC0L3QviDRgtC+0YfQvdC+O9Cn0YLQviDQv9GA0L7QstC10YDQuNGC0YwNCtCS0YDQtdC80Y8g0Lgg0YfQsNGB0L7QstC+0Lkg0L/QvtGP0YE7Ozs7DQrQntGC0LrRg9C00LAg0LLQt9GP0YIg0L3QvtC80LXRgDs7OzsNCtCh0L/QvtGB0L7QsSDQvtGC0YHQu9C10LbQuNCy0LDQvdC40Y87Ozs7DQrQn9C+0LTQvNC10L3QuNC70YHRjyDQu9C4INC90L7QvNC10YA7Ozs7DQrQl9Cy0L7QvdC+0Log0LIg0YLQtdC70LXRhNC+0L3QuNC4Ozs7Ow0K0KHRgtCw0YLRg9GBINC+0YLQstC10YLQsDs7OzsNCtCX0LDQv9C40YHRjCDQsiDQutC+0LvQu9GC0YDQtdC60LjQvdCz0LU7Ozs7DQrQktGA0LXQvNGPINC/0LXRgNC10LTQsNGH0Lgg0LIg0JzQtdGC0YDQuNC60YM7Ozs7DQrQotC40L8g0LfQstC+0L3QutCwINCyINC00LXRgtCw0LvQuNC30LDRhtC40Lg7Ozs7DQrQn9GA0LjQstGP0LfQutCwINC6INCy0LjQt9C40YLRgzs7OzsNCtCY0YHRgtC+0YfQvdC40Log0LLQuNC30LjRgtCwOzs7Ow0K0JfQsNC/0LjRgdGMINCyIENSTTs7OzsNCtCY0YLQvtCzINGA0LDQt9Cz0L7QstC+0YDQsDs7OzsNCtCe0LPRgNCw0L3QuNGH0LXQvdC40LUg0LLRi9Cy0L7QtNCwOzs7Ow0K"><strong>Скачать таблицу · Проверка звонка (CSV)</strong></a></p><p>Откройте файл в Excel или Google Таблицах. Если всё попало в одну колонку, выберите при импорте разделитель «точка с запятой». Поля заполняются вручную.</p>
+<h2 id="step-5">Как решить, какую рекламу оставить</h2>
+<p>Вернёмся к 80 звонкам. Если за прошлый месяц сохранился только общий журнал вызовов, оставьте источник неизвестным. Если для части есть достоверная привязка, выделите эту часть отдельно. Не распределяйте оставшиеся звонки пропорционально рекламным расходам.</p>
+<p>На следующей неделе для каждого канала сопоставьте новые обращения, записи и визиты в клинику. Если реклама приводит звонки, но часть остаётся без ответа, пригодится <a href="/blog/propushchennye-zvonki-klientov/">разбор пропущенных вызовов</a>. Если звонок есть в телефонии и теряется до отчёта, начните с <a href="/web-analytics/">проверки настройки аналитики</a>.</p>
+
+<h2 class="faq-heading">Частые вопросы</h2><div class="article-faq"><details><summary>Можно ли отличить звонки с Карт и с сайта без динамической подмены?</summary><p>Да, если закрепить за этими местами разные постоянные номера и учитывать, какой номер набрали. Отдельные объявления внутри одного канала так различить не получится.</p></details><details><summary>Если на сайте всегда один и тот же номер, подмена сломана?</summary><p>При повторном просмотре страницы вы можете видеть прежний номер. Проверьте условия подмены и журнал сервиса на новом тестовом визите.</p></details><details><summary>Почему источник звонка может оказаться неточным?</summary><p>Например, посетитель сохранил временный номер и позвонил позже. Проверьте у сервиса срок закрепления номера и сопоставьте время звонка с подходящим визитом.</p></details><details><summary>Звонок длился две минуты. Можно считать его заявкой?</summary><p>Продолжительность сама по себе не говорит о результате. За две минуты человек мог перенести старую запись. Отдельно отмечайте новые обращения и повторные звонки.</p></details></div>
+      <div class="article-author">
+        <img src="/assets/main-photo.jpg" alt="" width="52" height="52" loading="lazy">
+        <div><strong>Алексей Смирнов</strong><span>Специалист по платной рекламе и веб-аналитике</span></div>
+      </div>
+
+      <nav class="article-related" aria-label="Читайте также">
+        <h2>Читайте также</h2>
+        <div class="article-related-grid"><a href="/blog/propushchennye-zvonki-klientov/">Как посчитать потери из-за пропущенных звонков →</a><a href="/blog/analytics/">Все статьи рубрики «Аналитика» →</a></div>
+      </nav>
+    </div>
+  </article>
+</main>
+<script src="/assets/js/main.js?v=88b2307b213a"></script>
+</body>
+</html>

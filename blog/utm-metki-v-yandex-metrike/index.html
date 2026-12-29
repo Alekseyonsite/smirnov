@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Где посмотреть UTM-метки в Яндекс Метрике и найти пропавшую метку</title>
+  <meta name="description" content="Где в Метрике посмотреть источник и кампанию. Пример ссылки и пошаговая проверка, если метки пропали при переходе или не дошли до заявки в CRM.">
+  <meta name="author" content="Алексей Смирнов">
+  <link rel="canonical" href="https://smirnovads.com/blog/utm-metki-v-yandex-metrike/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://smirnovads.com/blog/utm-metki-v-yandex-metrike/">
+  <meta property="og:title" content="Где посмотреть UTM-метки в Яндекс Метрике и что делать, если их нет">
+  <meta property="og:description" content="Где в Метрике посмотреть источник и кампанию. Пример ссылки и пошаговая проверка, если метки пропали при переходе или не дошли до заявки в CRM.">
+  <meta property="og:image" content="https://smirnovads.com/assets/img/og-home.png">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Алексей Смирнов">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Где посмотреть UTM-метки в Яндекс Метрике и что делать, если их нет">
+  <meta name="twitter:description" content="Где в Метрике посмотреть источник и кампанию. Пример ссылки и пошаговая проверка, если метки пропали при переходе или не дошли до заявки в CRM.">
+  <meta name="twitter:image" content="https://smirnovads.com/assets/img/og-home.png">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": "https://smirnovads.com/blog/utm-metki-v-yandex-metrike/",
+  "headline": "Где посмотреть UTM-метки в Яндекс Метрике и что делать, если их нет",
+  "description": "Где в Метрике посмотреть источник и кампанию. Пример ссылки и пошаговая проверка, если метки пропали при переходе или не дошли до заявки в CRM.",
+  "author": {
+    "@type": "Person",
+    "name": "Алексей Смирнов",
+    "url": "https://smirnovads.com/"
+  },
+  "image": "https://smirnovads.com/assets/img/og-home.png",
+  "dateCreated": "2026-12-29",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "articleSection": "Аналитика",
+  "inLanguage": "ru"
+}
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://smirnovads.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://smirnovads.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Аналитика",
+      "item": "https://smirnovads.com/blog/analytics/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Метки UTM",
+      "item": "https://smirnovads.com/blog/utm-metki-v-yandex-metrike/"
+    }
+  ]
+}
+  </script>
+  <!-- Yandex.Metrika counter -->
+  <script>
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=108992580', 'ym');
+    ym(108992580, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="stylesheet" href="/assets/css/main.css?v=6ebf57830229">
+  <link rel="stylesheet" href="/assets/css/blog-article.css?v=4ccc3fc3139a">
+</head>
+<body>
+<noscript><div class="article-counter"><img src="https://mc.yandex.ru/watch/108992580" alt=""></div></noscript>
+<script src="/assets/js/nav.js?v=7ac564a9bb0e"></script>
+<main class="blog-article">
+  <article>
+    <header class="article-hero article-reading-wrap">
+      <nav class="breadcrumb" aria-label="Навигация по сайту">
+        <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog/">Блог</a><span aria-hidden="true">/</span>
+        <a href="/blog/analytics/">Аналитика</a><span aria-hidden="true">/</span><span aria-current="page">Метки UTM</span>
+      </nav>
+      <p class="article-category">Аналитика · Метки UTM</p>
+      <h1>Где посмотреть UTM-метки в Яндекс Метрике и что делать, если их нет</h1>
+      <div class="article-meta">
+        <span>Алексей Смирнов</span>
+        <time datetime="2026-12-29">29 декабря 2026</time>
+        <span class="article-reading-time">4 мин чтения</span>
+      </div>
+    </header>
+
+    <div class="article-body article-reading-wrap">
+<p><strong>Откройте нужный счётчик и перейдите в «Отчёты» → «Источники» → «Метки UTM».</strong> Выберите период, когда люди переходили по ссылке. В таблице раскройте источник, затем канал и название кампании.</p>
+<p>Допустим, онлайн-школа разместила в двух телеграм-каналах ссылку на открытый урок. В отчёте есть Telegram и есть сам урок. Как узнать, какое из двух размещений привело учеников?</p>
+<p>Для начала откройте оба опубликованных поста и скопируйте ссылки. Если они одинаковые до последнего символа, в отчёте может просто не быть нужного различия.</p>
+<nav class="article-toc" aria-label="Оглавление"><strong>В этой статье</strong><ol><li><a href="#step-1">Что искать в отчёте</a></li><li><a href="#step-2">Почему метка есть в ссылке, но её нет в таблице</a></li><li><a href="#step-3">Как провести один контрольный переход</a></li><li><a href="#step-4">Почему в Метрике кампания есть, а в заявке поле пустое</a></li></ol></nav>
+<h2 id="step-1">Что искать в отчёте</h2>
+<p>UTM-метки — это подписи в конце ссылки. Вы сами задаёте их до публикации. С их помощью можно отличить переход из одного поста от перехода из другого.</p>
+<p>Представим, что школа разместила в первом канале такую ссылку. Адрес вымышленный.</p>
+<p><code>https&#58;//example.org/lesson?<wbr>utm_source=<wbr>telegram&amp;<wbr>utm_medium=<wbr>paid_social&amp;<wbr>utm_campaign=<wbr>lesson&amp;<wbr>utm_content=<wbr>channel_a</code></p>
+<div class="guide-data"><table>
+<thead>
+<tr>
+<th>Часть ссылки</th>
+<th>Какое значение искать</th>
+<th>Что оно значит в примере</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>utm_source</td>
+<td>telegram</td>
+<td>Откуда пришёл человек</td>
+</tr>
+<tr>
+<td>utm_medium</td>
+<td>paid_social</td>
+<td>Платное размещение в соцсетях</td>
+</tr>
+<tr>
+<td>utm_campaign</td>
+<td>lesson</td>
+<td>Кампания открытого урока</td>
+</tr>
+<tr>
+<td>utm_content</td>
+<td>channel_a</td>
+<td>Первое размещение</td>
+</tr>
+</tbody></table></div>
+<p>Для второго канала школа поменяла последнее значение на <code>channel_b</code>. Теперь в <a href="https://yandex.ru/support/metrica/ru/reports/tags-utm">отчёте «Метки UTM»</a> раскройте строку с уроком до уровня <code>utm_content</code>. Если таблица заканчивается раньше, откройте «Группировки» и добавьте недостающий параметр.</p>
+<p>Сравните визиты, затем выберите одну и ту же цель успешной регистрации для обоих размещений. Проверьте, какую модель атрибуции вы используете. Она определяет, какому переходу засчитывается результат. Меняя её между двумя выгрузками, вы можете получить разные итоги для одного урока.</p>
+<h2 id="step-2">Почему метка есть в ссылке, но её нет в таблице</h2>
+<p><strong>Сначала найдите знакомое значение.</strong> Например, ищите <code>lesson</code>, а не весь адрес. Значения с разными заглавными и строчными буквами могут оказаться в разных строках. Временно снимите фильтры и убедитесь, что открыт счётчик именно той страницы, куда попал посетитель.</p>
+<p><strong>Пройдите весь маршрут из публикации.</strong> Посмотрите, что откроется после сокращателя ссылок и переадресаций. Если адрес изменился, сравните его с опубликованной ссылкой. Изменение адреса — повод проверить, что успел увидеть счётчик.</p>
+<aside class="article-panel">
+<p><strong>Когда исчезнувшая метка ещё ничего не доказывает</strong></p>
+<p>После перехода ссылка в браузере стала короткой. Возможны два сценария. Сервер сразу перенаправил посетителя на страницу без меток. Или страница загрузилась с метками, счётчик получил их и только потом сайт убрал длинный хвост из адресной строки.</p>
+<p>Отличить эти ситуации поможет тест с уникальной подписью. Если она нашлась в отчёте, короткий адрес в браузере сам по себе не проблема.</p>
+</aside>
+<h2 id="step-3">Как провести один контрольный переход</h2>
+<ol>
+<li>В <a href="/utm/">генераторе UTM-меток</a> укажите адрес своей страницы. Проставьте источник, канал и отдельное название кампании, например <code>test_lesson_29</code>. Не вставляйте в ссылку телефоны, имена и почту.</li>
+<li>Отправьте ссылку себе в мессенджер. Откройте её в новой приватной сессии, где ещё не заходили на сайт. Если проверяете сокращатель, пропустите тестовую ссылку через него. Не размечайте ради теста внутреннюю кнопку сайта.</li>
+<li>Запишите время и конечный адрес. После обновления отчёта проверьте, появился ли визит на нужной странице и нашлась ли ваша подпись. Если самого визита нет, начните с <a href="/blog/kak-proverit-yandex-metriku/">проверки счётчика</a>, настроек согласия и исключения собственных посещений.</li>
+<li>Если визит есть, а подписи нет, повторите проверку с прямой ссылкой без сокращателя, в новой сессии и с другим тестовым названием. Если второй вариант виден, передайте специалисту обе ссылки и попросите проверить цепочку переходов.</li>
+</ol>
+<h2 id="step-4">Почему в Метрике кампания есть, а в заявке поле пустое</h2>
+<p>Метрика записывает визит. Данные для карточки клиента в CRM, системе учёта заявок, отправляет форма сайта или подключённый к ней сервис. У них разные задачи.</p>
+<p>На тестовой заявке сравните три места. Появилась ли кампания в отчёте? Записалось ли её значение в данных формы? Заполнилось ли соответствующее поле сделки? Если значение есть в форме и теряется дальше, проверьте, в какое поле CRM его передают. Если в форме его нет, выясните, как сайт сохраняет метки при переходе со страницы урока к регистрации.</p>
+<p><a download="utm-metki-v-yandex-metrike.csv" href="data:text/csv;base64,77u/0K3RgtCw0L870KfRgtC+INC+0LbQuNC00LDQu9C4O9Cn0YLQviDRg9Cy0LjQtNC10LvQuDvQmtGC0L4g0L/RgNC+0LLQtdGA0LjRgjvQp9GC0L4g0LjRgdC/0YDQsNCy0LjRgtGMDQrQlNCw0YLQsCDQuCDQstGA0LXQvNGPINGC0LXRgdGC0LA7Ozs7DQrQmtCw0L3QsNC7INC/0YPQsdC70LjQutCw0YbQuNC4Ozs7Ow0KdXRtX3NvdXJjZTs7OzsNCnV0bV9tZWRpdW07Ozs7DQp1dG1fY2FtcGFpZ247Ozs7DQp1dG1fY29udGVudDs7OzsNCtCf0LDRgNCw0LzQtdGC0YDRiyDQuNGB0YXQvtC00L3QvtC5INGB0YHRi9C70LrQuDs7OzsNCtCf0LDRgNCw0LzQtdGC0YDRiyDQv9C+0YHQu9C1INC/0LXRgNC10LDQtNGA0LXRgdCw0YbQuNC4Ozs7Ow0K0KHRh9GR0YLRh9C40Log0Lgg0LTQvtC80LXQvTs7OzsNCtCi0LXRgdGC0L7QstGL0Lkg0LLQuNC30LjRgiDQstC40LTQtdC9Ozs7Ow0K0J/QtdGA0LjQvtC0INC4INC80L7QtNC10LvRjCDQsNGC0YDQuNCx0YPRhtC40Lg7Ozs7DQrQmNGB0YLQvtGH0L3QuNC6INCyINC+0YLRh9GR0YLQtTs7OzsNCtCa0LDQvdCw0Lsg0LIg0L7RgtGH0ZHRgtC1Ozs7Ow0K0JrQsNC80L/QsNC90LjRjyDQsiDQvtGC0YfRkdGC0LU7Ozs7DQrQoNCw0LfQvNC10YnQtdC90LjQtSDQsiDQvtGC0YfRkdGC0LUgKHV0bV9jb250ZW50KTs7OzsNCtCX0L3QsNGH0LXQvdC40LUg0LIg0YTQvtGA0LzQtTs7OzsNCtCX0L3QsNGH0LXQvdC40LUg0LIgQ1JNOzs7Ow0K0J/QvtCy0YLQvtGA0L3Ri9C5INGC0LXRgdGCOzs7Ow0K"><strong>Скачать таблицу · Проверка меток от ссылки до заявки (CSV)</strong></a></p><p>Откройте файл в Excel или Google Таблицах. Если всё попало в одну колонку, выберите при импорте разделитель «точка с запятой». Поля заполняются вручную.</p>
+<p>Для школы итог проверки простой. В отчёте должны различаться два размещения. Чтобы затем сравнить оплаты учеников, нужно ещё связать каждую регистрацию с продажей. Этот путь можно разобрать при <a href="/web-analytics/">настройке веб-аналитики</a>.</p>
+
+<h2 class="faq-heading">Частые вопросы</h2><div class="article-faq"><details><summary>Как добавить UTM-метку в самом отчёте?</summary><p>Метку добавляют к ссылке перед размещением. Изменение группировки помогает увидеть уже собранные данные, но не создаёт новую метку для прошлых переходов.</p></details><details><summary>Что делать, если в адресе уже есть знак вопроса?</summary><p>Если после него уже есть параметры, добавьте следующий через амперсанд (&amp;). Метки должны находиться до символа #, которым обычно начинается ссылка на раздел страницы.</p></details><details><summary>Можно ли различить два канала задним числом?</summary><p>Проверьте отдельные страницы входа, промокоды и журналы переходов, если они велись. Если отличительных признаков нет, точное распределение по двум постам останется неизвестным.</p></details><details><summary>Почему число переходов в канале больше числа визитов в Метрике?</summary><p>Человек может нажать ссылку несколько раз или закрыть страницу до загрузки счётчика. Для поиска потери сравните одинаковые даты и пройдите один контрольный переход.</p></details></div>
+      <div class="article-author">
+        <img src="/assets/main-photo.jpg" alt="" width="52" height="52" loading="lazy">
+        <div><strong>Алексей Смирнов</strong><span>Специалист по платной рекламе и веб-аналитике</span></div>
+      </div>
+
+      <nav class="article-related" aria-label="Читайте также">
+        <h2>Читайте также</h2>
+        <div class="article-related-grid"><a href="/blog/kak-proverit-yandex-metriku/">Как проверить установку счётчика →</a><a href="/blog/analytics/">Все статьи рубрики «Аналитика» →</a></div>
+      </nav>
+    </div>
+  </article>
+</main>
+<script src="/assets/js/main.js?v=88b2307b213a"></script>
+</body>
+</html>
